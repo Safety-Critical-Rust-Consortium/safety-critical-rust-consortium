@@ -14,10 +14,10 @@
 2. Acceptance of [Previous Meeting Minutes](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-consortium/blob/main/subcommittee/coding-guidelines/meetings/2026-11-18/minutes.md)
 3. Introduction of new members
 4. Follow-up from the MISRA C++ mapping review
-   - Continue [\#1255](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1255), focusing on the new Directive 0.3.2 work:
-     - [\#1264](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1264): safe-callable functions that can cause undefined behavior must be `unsafe`.
-     - [\#1265](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1265): calls must satisfy documented contracts.
-     - [\#1266](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1266): unsafe blocks and unsafe functions must document their safety reasoning and contracts.
+   - Continue [#1255](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1255), focusing on the new Directive 0.3.2 work:
+     - [#1264](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1264): safe-callable functions that can cause undefined behavior must be `unsafe`.
+     - [#1265](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1265): calls must satisfy documented contracts.
+     - [#1266](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1266): unsafe blocks and unsafe functions must document their safety reasoning and contracts.
    - Work through the scope, examples, and next steps for these drafts.
 5. FLS study group
    - Update on the first session and regular meeting schedule in the [Zulip discussion](https://rust-lang.zulipchat.org/#narrow/channel/579369-safety-critical-consortium.2Fcoding-guidelines/topic/FLS.20Study.20Group.20-.20updating.20guidelines).
@@ -25,28 +25,23 @@
    - Check in on the remaining follow-ons, including FFI scope, function-local statics, `Deref` coercions, `Clone`/`Drop`/`Pin`, and unintended copies.
    - Remaining work toward coding guidelines v0.2.0.
 
-   ## **Check-in area**
+## **Check-in area**
 
-   **Please add your name, and an emoji that describes your day.**
+**Please add your name, and an emoji that describes your day.**
 
 - Pete LeVasseur 😹
-- xx
-- Oreste Bernardi🥶
-- xx
+- Oreste Bernardi 🥶
 - Mira Baumann 🦎
 - Alex Celeste ☕
-- xx
 - Samuel Wright 😴
 - Max Jacinto 😵‍💫
-- xx
-- xx
-- xx
 - Mario Mottl 🦃
 
-  **Notetaker:**
+**Notetaker:**
 
 - Oreste Bernardi
-- For tips on how we take notes in the Safety-Critical Rust Consortium, please see the [Meeting Notetaker Role](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-consortium/blob/main/docs/notetaker-role.md) doc.
+
+For tips on how we take notes in the Safety-Critical Rust Consortium, please see the [Meeting Notetaker Role](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-consortium/blob/main/docs/notetaker-role.md) doc.
 
 ## **Housekeeping section**
 
@@ -56,12 +51,12 @@
 - [`contributor experience` view](https://github.com/orgs/rustfoundation/projects/1/views/4)
 - [`coding guideline` view](https://github.com/orgs/rustfoundation/projects/1/views/5)
 
-  ## **Meeting Minutes**
+## **Meeting Minutes**
 
 - Previous meeting minutes
   - Approved
 - Follow up MISRA C++
-  - Completed Review of [\#1255](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1255)
+  - Completed Review of [#1255](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1255)
     - Item 7.0.1
       1. **Pete** will create an issue to map 7.0.1 into multiple rust coding guidelines.
     - Item 8.2.8
@@ -73,20 +68,19 @@
       2. We map exception 1 from MISRA C++ to Rust
       3. We add another exception for enums that hold data, because those are also used as “symbolic values”
     - Item 11.3.2
-      1. It is applying that applies to Rust. There is no consensus if it is applicable to Box\<\> and other smart pointers. Deref is some cases create situation that are difficult to review (e.g. automatic dereferencing performed by compiler to match type)
+      1. It is applying that applies to Rust. There is no consensus if it is applicable to `Box<>` and other smart pointers. Deref is some cases create situation that are difficult to review (e.g. automatic dereferencing performed by compiler to match type)
       2. **Mira** shall open an issue about how to handle Box and types that implement Deref.
     - Item 19.3.5
       1. **Pete** shall create an issue to see if it is specified what is happening. Present implementation in rustc is fully defined.
-  -
 
-  ## **Material**
+## **Material**
 
-  Meeting-specific reading:
+Meeting-specific reading:
 
 - [November 18 meeting minutes](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-consortium/blob/main/subcommittee/coding-guidelines/meetings/2026-11-18/minutes.md)
-- [MISRA C++ mapping PR \#1226](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/pull/1226)
-- [\#1255 Questions left from the mapping review](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1255)
-- [\#1264 Unsafe functions and soundness](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1264)
-- [\#1265 Documented function contracts](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1265)
-- [\#1266 Safety reasoning and contracts](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1266)
+- [MISRA C++ mapping PR #1226](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/pull/1226)
+- [#1255 Questions left from the mapping review](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1255)
+- [#1264 Unsafe functions and soundness](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1264)
+- [#1265 Documented function contracts](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1265)
+- [#1266 Safety reasoning and contracts](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/issues/1266)
 - [FLS Audit Guide](https://github.com/Safety-Critical-Rust-Consortium/safety-critical-rust-coding-guidelines/blob/main/docs/fls-audit.md)
