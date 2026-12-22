@@ -80,4 +80,6 @@
 | Andrew Lynch               | Ampere Computing                       | Observer                    | @alynch-ampere     |
 | Mario Mottl                | in-tech (an Infosys company)            | Producer                    | @MarioMottl-in-tech |
 | Arnaud Riess               | Individual                             | Producer                    | @arnoox            |
+| Javier Villarreal          | Individual                             | Observer                    | @jvarias02         |
+| Daniel Dominguez           | Parasoft                               | Producer                    | @daniel-parasoft   |
 
